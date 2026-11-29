@@ -288,7 +288,14 @@ export default function OrdersScreen() {
                       </Text>
                     </View>
                     <View style={{ flex: 1 }}>
-                      <Text style={[styles.dishName, { color: currentText }]}>{dish.name}</Text>
+                      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
+                        <Text style={[styles.dishName, { color: currentText }]}>{dish.name}</Text>
+                        {dish.variantName ? (
+                          <View style={styles.variantBadge}>
+                            <Text style={styles.variantBadgeText}>{dish.variantName}</Text>
+                          </View>
+                        ) : null}
+                      </View>
                       {dish.notes && (
                         <Text style={styles.dishNoteText}>⚡ Note: {dish.notes}</Text>
                       )}
@@ -592,6 +599,17 @@ const styles = StyleSheet.create({
   dishName: {
     fontSize: 14,
     fontWeight: '700',
+  },
+  variantBadge: {
+    backgroundColor: Colors.primaryLight,
+    paddingHorizontal: 6,
+    paddingVertical: 1.5,
+    borderRadius: 6,
+  },
+  variantBadgeText: {
+    fontSize: 10,
+    fontWeight: '700',
+    color: Colors.primaryDark,
   },
   dishNoteText: {
     fontSize: 11,

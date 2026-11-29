@@ -5,6 +5,7 @@ import { apiClient } from '../services/api/client';
 export interface OrderItem {
   id: string;
   name: string;
+  variantName?: string | null;
   quantity: number;
   category: string;
   notes?: string;
@@ -74,6 +75,7 @@ export const useOrdersStore = create<OrdersState>((set, get) => ({
           items: (o.items || []).map((it: any) => ({
             id: it._id || String(Math.random()),
             name: it.name,
+            variantName: it.variantName || null,
             quantity: it.quantity || 1,
             category: it.category || 'Dishes',
             notes: it.notes,

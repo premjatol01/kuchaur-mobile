@@ -6,6 +6,7 @@ import { apiClient } from '../services/api/client';
 export interface TableItem {
   id: string;
   name: string;
+  variantName?: string | null;
   price: number;
   quantity: number;
   notes?: string;
@@ -92,6 +93,7 @@ export const useFloorStore = create<FloorState>((set, get) => ({
               (ord.items || []).map((it: any) => ({
                 id: it._id || String(Math.random()),
                 name: it.name,
+                variantName: it.variantName || null,
                 price: it.price || 0,
                 quantity: it.quantity || 1,
                 notes: it.notes,

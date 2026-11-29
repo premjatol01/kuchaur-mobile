@@ -238,7 +238,7 @@ export default function BillingScreen() {
                 <View style={styles.itemsPreviewContainer}>
                   {item.items.slice(0, 3).map((dish, i) => (
                     <Text key={i} style={styles.itemPreviewLine} numberOfLines={1}>
-                      • {dish.quantity}x {dish.name} (₹{dish.price * dish.quantity})
+                      • {dish.quantity}x {dish.name}{dish.variantName ? ` (${dish.variantName})` : ''} (₹{dish.price * dish.quantity})
                     </Text>
                   ))}
                   {item.items.length > 3 && (
@@ -376,7 +376,7 @@ export default function BillingScreen() {
               {tableToSettle?.items.map((item, idx) => (
                 <View key={idx} style={styles.breakdownItemRow}>
                   <Text style={styles.breakdownItemQty}>{item.quantity}x</Text>
-                  <Text style={styles.breakdownItemName}>{item.name}</Text>
+                  <Text style={styles.breakdownItemName}>{item.name}{item.variantName ? ` (${item.variantName})` : ''}</Text>
                   <Text style={styles.breakdownItemPrice}>₹{item.price * item.quantity}</Text>
                 </View>
               ))}
@@ -546,7 +546,7 @@ export default function BillingScreen() {
 
                 {selectedInvoice?.items.map((it, idx) => (
                   <View key={idx} style={styles.paperTableRow}>
-                    <Text style={[styles.paperTd, { flex: 2 }]}>{it.name}</Text>
+                    <Text style={[styles.paperTd, { flex: 2 }]}>{it.name}{it.variantName ? ` (${it.variantName})` : ''}</Text>
                     <Text style={[styles.paperTd, { flex: 0.8, textAlign: 'center' }]}>{it.quantity}</Text>
                     <Text style={[styles.paperTd, { flex: 1, textAlign: 'right' }]}>₹{it.price * it.quantity}</Text>
                   </View>
