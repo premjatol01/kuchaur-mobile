@@ -1,8 +1,5 @@
-<<<<<<< HEAD
 # KuchAur Restaurant Mobile App (React Native + Expo SDK 58)
-=======
-# Tablly Restaurant Mobile App (React Native + Expo SDK 58)
->>>>>>> 04582acfdaac623f67e22fc7fe842a054eb8d1ed
+
 
 > **Single Multi-Role Restaurant Operations Mobile Application**  
 > Dynamic RBAC station for **Restaurant Admins**, **Floor Waiters**, **Kitchen Chefs (KDS)**, and **Counter Cashiers**.

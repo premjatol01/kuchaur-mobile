@@ -12,11 +12,8 @@ export interface StockItem {
   isVegetarian: boolean;
 }
 
-<<<<<<< HEAD
 const STOCK_STORAGE_KEY = 'kuchaur_mobile_stock_v1';
-=======
-const STOCK_STORAGE_KEY = 'tablly_mobile_stock_v1';
->>>>>>> 04582acfdaac623f67e22fc7fe842a054eb8d1ed
+
 
 export const INITIAL_MENU_ITEMS: StockItem[] = [];
 

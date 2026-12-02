@@ -22,11 +22,8 @@ export interface InvoiceRecord {
   settledAt: number;
 }
 
-<<<<<<< HEAD
 const STORAGE_KEY = 'kuchaur_mobile_settlements_v1';
-=======
-const STORAGE_KEY = 'tablly_mobile_settlements_v1';
->>>>>>> 04582acfdaac623f67e22fc7fe842a054eb8d1ed
+
 
 export const INITIAL_SETTLED_INVOICES: InvoiceRecord[] = [];
 

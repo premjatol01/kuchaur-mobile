@@ -17,11 +17,8 @@ export interface MobileStaffMember {
   isOwner?: boolean;
 }
 
-<<<<<<< HEAD
 const STORAGE_KEY = 'kuchaur_mobile_staff_v1';
-=======
-const STORAGE_KEY = 'tablly_mobile_staff_v1';
->>>>>>> 04582acfdaac623f67e22fc7fe842a054eb8d1ed
+
 
 export const INITIAL_STAFF_MEMBERS: MobileStaffMember[] = [];
 

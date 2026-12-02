@@ -1,8 +1,5 @@
-<<<<<<< HEAD
 // KuchAur Design Tokens (Aligned with design.md and restaurant-admin)
-=======
-// Tablly Design Tokens (Aligned with design.md and restaurant-admin)
->>>>>>> 04582acfdaac623f67e22fc7fe842a054eb8d1ed
+
 
 export const Colors = {
   // Brand Terracotta (Restaurant Operations & Admin)

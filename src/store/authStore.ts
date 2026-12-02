@@ -31,13 +31,9 @@ interface AuthState {
   clearError: () => void;
 }
 
-<<<<<<< HEAD
 const STORAGE_TOKEN_KEY = 'kuchaur_mobile_token';
 const STORAGE_USER_KEY = 'kuchaur_mobile_user';
-=======
-const STORAGE_TOKEN_KEY = 'tablly_mobile_token';
-const STORAGE_USER_KEY = 'tablly_mobile_user';
->>>>>>> 04582acfdaac623f67e22fc7fe842a054eb8d1ed
+
 
 export const useAuthStore = create<AuthState>((set, get) => ({
   user: null,

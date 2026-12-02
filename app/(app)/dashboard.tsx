@@ -111,11 +111,8 @@ export default function DashboardScreen() {
         <View style={styles.restaurantInfo}>
           <Store size={20} color={Colors.primary} />
           <View>
-<<<<<<< HEAD
             <Text style={styles.restaurantName}>{user?.restaurantName || 'KuchAur Restaurant'}</Text>
-=======
-            <Text style={styles.restaurantName}>{user?.restaurantName || 'Tablly Restaurant'}</Text>
->>>>>>> 04582acfdaac623f67e22fc7fe842a054eb8d1ed
+
             <Text style={styles.restaurantSubtitle}>{user?.roleName || 'Restaurant Admin'} • Live Station</Text>
           </View>
         </View>

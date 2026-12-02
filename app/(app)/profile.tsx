@@ -122,11 +122,8 @@ export default function ProfileScreen() {
         </View>
         <View style={{ flex: 1 }}>
           <Text style={styles.staffName}>{user?.name || 'Restaurant Admin'}</Text>
-<<<<<<< HEAD
           <Text style={styles.staffEmail}>{user?.email || 'admin@kuchaur.com'}</Text>
-=======
-          <Text style={styles.staffEmail}>{user?.email || 'admin@tablly.com'}</Text>
->>>>>>> 04582acfdaac623f67e22fc7fe842a054eb8d1ed
+
           <View style={styles.roleBadge}>
             <ShieldCheck size={11} color={Colors.primaryDark} />
             <Text style={styles.roleBadgeText}>{roleName || role?.toUpperCase()}</Text>

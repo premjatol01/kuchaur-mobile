@@ -1,31 +1,20 @@
 {
   "expo": {
-<<<<<<< HEAD
     "name": "KuchAur Restaurant Ops",
     "slug": "kuchaur-restaurant-ops",
     "scheme": "kuchaur",
-=======
-    "name": "Tablly Restaurant Ops",
-    "slug": "tablly-restaurant-ops",
-    "scheme": "tablly",
->>>>>>> 04582acfdaac623f67e22fc7fe842a054eb8d1ed
+
     "version": "1.0.0",
     "orientation": "default",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true,
-<<<<<<< HEAD
       "bundleIdentifier": "com.kuchaur.restaurantops"
     },
     "android": {
       "package": "com.kuchaur.restaurantops",
-=======
-      "bundleIdentifier": "com.tablly.restaurantops"
-    },
-    "android": {
-      "package": "com.tablly.restaurantops",
->>>>>>> 04582acfdaac623f67e22fc7fe842a054eb8d1ed
+
       "adaptiveIcon": {
         "backgroundColor": "#D9480F",
         "foregroundImage": "./assets/android-icon-foreground.png",

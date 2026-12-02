@@ -1,8 +1,5 @@
-<<<<<<< HEAD
 // KuchAur Role-Based Access Control (RBAC) Constants
-=======
-// Tablly Role-Based Access Control (RBAC) Constants
->>>>>>> 04582acfdaac623f67e22fc7fe842a054eb8d1ed
+
 // Direct parity with restaurant-admin/src/pages/staff/data/staffData.js
 
 export interface Permission {
