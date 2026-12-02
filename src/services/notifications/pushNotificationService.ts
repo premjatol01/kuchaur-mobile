@@ -6,7 +6,11 @@ import { router } from 'expo-router';
 import { apiClient } from '../api/client';
 import { playUrgentNewOrderFeedback } from '../audio/soundService';
 
+<<<<<<< HEAD
 const CACHED_PUSH_TOKEN_KEY = 'kuchaur_device_push_token';
+=======
+const CACHED_PUSH_TOKEN_KEY = 'tablly_device_push_token';
+>>>>>>> 04582acfdaac623f67e22fc7fe842a054eb8d1ed
 
 // 1. Configure foreground notification presentation behavior
 Notifications.setNotificationHandler({

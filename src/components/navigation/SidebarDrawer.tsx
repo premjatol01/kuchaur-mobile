@@ -159,7 +159,11 @@ export function SidebarDrawer() {
                 <Store size={20} color="#FFFFFF" />
               </View>
               <View style={{ flex: 1 }}>
+<<<<<<< HEAD
                 <Text style={styles.brandTitle}>{user?.restaurantName || 'KuchAur'}</Text>
+=======
+                <Text style={styles.brandTitle}>{user?.restaurantName || 'Tablly'}</Text>
+>>>>>>> 04582acfdaac623f67e22fc7fe842a054eb8d1ed
                 <Text style={styles.brandSubtitle}>{roleName || (isAdmin ? 'Restaurant Admin' : 'Staff Member')} • Live</Text>
               </View>
               <TouchableOpacity style={styles.closeBtn} onPress={closeSidebar}>

@@ -4,7 +4,11 @@ import Constants from 'expo-constants';
 import { Platform } from 'react-native';
 
 /**
+<<<<<<< HEAD
  * KuchAur Backend API URL:
+=======
+ * Tablly Backend API URL:
+>>>>>>> 04582acfdaac623f67e22fc7fe842a054eb8d1ed
  * - Production cloud backend on Render: https://mms-api-backend.onrender.com/api
  * - Local fallback (if local backend is explicitly running on port 5000)
  */
@@ -29,7 +33,11 @@ export const apiClient = axios.create({
 apiClient.interceptors.request.use(
   async (config) => {
     try {
+<<<<<<< HEAD
       const token = await AsyncStorage.getItem('kuchaur_mobile_token');
+=======
+      const token = await AsyncStorage.getItem('tablly_mobile_token');
+>>>>>>> 04582acfdaac623f67e22fc7fe842a054eb8d1ed
       if (token) {
         config.headers.Authorization = `Bearer ${token}`;
       }
@@ -47,8 +55,13 @@ apiClient.interceptors.response.use(
   async (error) => {
     if (error.response?.status === 401) {
       try {
+<<<<<<< HEAD
         await AsyncStorage.removeItem('kuchaur_mobile_token');
         await AsyncStorage.removeItem('kuchaur_mobile_user');
+=======
+        await AsyncStorage.removeItem('tablly_mobile_token');
+        await AsyncStorage.removeItem('tablly_mobile_user');
+>>>>>>> 04582acfdaac623f67e22fc7fe842a054eb8d1ed
       } catch {}
     }
     return Promise.reject(error);

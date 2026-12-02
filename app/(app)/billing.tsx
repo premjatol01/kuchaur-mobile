@@ -516,7 +516,11 @@ export default function BillingScreen() {
             {/* Printable Slip Paper */}
             <View style={styles.paperReceipt}>
               <View style={styles.paperBrand}>
+<<<<<<< HEAD
                 <Text style={styles.paperBrandName}>KUCHAUR GRAND BISTRO</Text>
+=======
+                <Text style={styles.paperBrandName}>TABLLY GRAND BISTRO</Text>
+>>>>>>> 04582acfdaac623f67e22fc7fe842a054eb8d1ed
                 <Text style={styles.paperBrandAddress}>
                   104 MG Road, Indiranagar, Bengaluru
                 </Text>
@@ -584,7 +588,11 @@ export default function BillingScreen() {
               <View style={styles.paperDividerDashed} />
 
               <View style={styles.paperFooter}>
+<<<<<<< HEAD
                 <Text style={styles.thankYouText}>Thank you for dining with KuchAur!</Text>
+=======
+                <Text style={styles.thankYouText}>Thank you for dining with Tablly!</Text>
+>>>>>>> 04582acfdaac623f67e22fc7fe842a054eb8d1ed
                 <Text style={styles.feedbackText}>Scan table QR for 5-star Google review rewards</Text>
               </View>
             </View>

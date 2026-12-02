@@ -47,7 +47,11 @@ export default function LoginScreen() {
           <View style={styles.iconCircle}>
             <UtensilsCrossed size={32} color="#FFFFFF" strokeWidth={2.2} />
           </View>
+<<<<<<< HEAD
           <Text style={styles.brandTitle}>KuchAur</Text>
+=======
+          <Text style={styles.brandTitle}>Tablly</Text>
+>>>>>>> 04582acfdaac623f67e22fc7fe842a054eb8d1ed
           <Text style={styles.brandTagline}>Restaurant Operations & Staff Station</Text>
         </View>
 
