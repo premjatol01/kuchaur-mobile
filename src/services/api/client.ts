@@ -6,13 +6,16 @@ import { Platform } from 'react-native';
 /**
  * KuchAur Backend API URL:
 
- * - Production cloud backend on Render: https://mms-api-backend.onrender.com/api
+ * - Production cloud backend on Render: https://kuchaur-backend.onrender.com/api
  * - Local fallback (if local backend is explicitly running on port 5000)
  */
-export const RENDER_CLOUD_API_URL = 'https://mms-api-backend.onrender.com/api';
+export const RENDER_CLOUD_API_URL = 'https://kuchaur-backend.onrender.com/api';
 
 export const getBackendBaseUrl = (): string => {
-  // Always use the live Render Cloud backend so real database data loads on mobile
+  const envUrl = process.env.EXPO_PUBLIC_API_URL?.trim();
+  if (envUrl) {
+    return envUrl.replace(/\/+$/, '');
+  }
   return RENDER_CLOUD_API_URL;
 };
 
